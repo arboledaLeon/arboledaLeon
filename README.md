@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm León 👋</h1>
-<h3 align="center">Biomedical Engineering student (Colombia 🇨🇴) — from sensor to insight</h3>
+<h3 align="center">Biomedical Engineering student (Colombia 🇨🇴) </h3>
 <p align="center">I build the embedded hardware that captures physiological signals, and the software that turns them into decisions</p>
 <p align="center"><em>Estudiante de Ingeniería Biomédica: construyo el hardware que captura señales fisiológicas y el software que las convierte en decisiones</em></p>
 
