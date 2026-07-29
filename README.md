@@ -12,10 +12,7 @@ Estudiante de octavo semestre de Ingeniería Biomédica. Me interesa la parte de
 
 <sub>
 
-**About me.** Seventh-semester Biomedical Engineering student. I'm interested in instrumentation: designing the hardware that captures a signal (sensors, analog signal conditioning, microcontrollers) as well as the software that processes it into something useful.
 
-
-</sub>
 
 ## Tecnologías
 
