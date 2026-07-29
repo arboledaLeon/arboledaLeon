@@ -6,19 +6,14 @@
 
 ## Sobre mí
 
-Estudiante de séptimo semestre de Ingeniería Biomédica. Me interesa la parte de instrumentación: diseñar el hardware que capta una señal (sensores, acondicionamiento analógico, microcontroladores) y también el software que la procesa y la convierte en algo útil.
+Estudiante de octavo semestre de Ingeniería Biomédica. Me interesa la parte de instrumentación: diseñar el hardware que capta una señal (sensores, acondicionamiento analógico, microcontroladores) y también el software que la procesa y la convierte en algo útil.
 
-He trabajado con sistemas embebidos (ESP32) en varios proyectos de curso y en un guante instrumentado para rehabilitación de mano, además de proyectos de análisis de datos por fuera de clase.
 
-Actualmente busco prácticas o roles junior relacionados con instrumentación biomédica, sistemas embebidos o datos aplicados a salud.
 
 <sub>
 
 **About me.** Seventh-semester Biomedical Engineering student. I'm interested in instrumentation: designing the hardware that captures a signal (sensors, analog signal conditioning, microcontrollers) as well as the software that processes it into something useful.
 
-I've worked with embedded systems (ESP32) across several coursework projects and an instrumented glove for hand rehabilitation, plus some data analysis projects outside of class.
-
-Currently looking for internships or junior roles related to biomedical instrumentation, embedded systems, or data applied to health.
 
 </sub>
 
