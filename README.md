@@ -1,62 +1,71 @@
-<h1 align="center">Hi, I'm León 👋</h1>
-<h3 align="center">Biomedical Engineering student (Colombia 🇨🇴) </h3>
-<p align="center">I build the embedded hardware that captures physiological signals, and the software that turns them into decisions</p>
-<p align="center"><em>Estudiante de Ingeniería Biomédica: construyo el hardware que captura señales fisiológicas y el software que las convierte en decisiones</em></p>
+<h1 align="center">León Arboleda</h1>
+<p align="center">Estudiante de Ingeniería Biomédica — Instituto Tecnológico Metropolitano (ITM), Medellín, Colombia</p>
+<p align="center"><sub>Biomedical Engineering student — Instituto Tecnológico Metropolitano (ITM), Medellín, Colombia</sub></p>
 
 <br>
 
-### 🔭 Currently / Actualmente
-- 🌱 Still a student, learning by building — biosignals, embedded systems & applied ML *(todavía estudiante, aprendiendo construyendo — bioseñales, sistemas embebidos y ML aplicado)*
-- 🤖 Exploring AI-assisted development to build faster while I learn the fundamentals *(explorando desarrollo asistido por IA para construir más rápido mientras aprendo las bases)*
-- 🌎 Open to remote internships / junior roles in health-tech, embedded systems or applied data *(abierto a prácticas o roles junior remotos en health-tech, sistemas embebidos o datos aplicados)*
+## Sobre mí
 
-<br>
+Estudiante de séptimo semestre de Ingeniería Biomédica. Me interesa la parte de instrumentación: diseñar el hardware que capta una señal (sensores, acondicionamiento analógico, microcontroladores) y también el software que la procesa y la convierte en algo útil.
 
-### 🧰 Tech stack
+He trabajado con sistemas embebidos (ESP32) en varios proyectos de curso y en un guante instrumentado para rehabilitación de mano, además de proyectos de análisis de datos por fuera de clase.
 
-**Languages** &nbsp;`Python` · `MicroPython` · `SQL` · `HTML/CSS`
+Actualmente busco prácticas o roles junior relacionados con instrumentación biomédica, sistemas embebidos o datos aplicados a salud.
 
-**Embedded & hardware** &nbsp;`ESP32` · `I²C` · `SPI` · `UART` · `BLE` · `IR (NEC)` · `ADC / DAC / PWM` · analog signal conditioning
+<sub>
 
-**Data & analysis** &nbsp;`pandas` · `NumPy` · `Matplotlib` · `Jupyter` · statistical modeling
+**About me.** Seventh-semester Biomedical Engineering student. I'm interested in instrumentation: designing the hardware that captures a signal (sensors, analog signal conditioning, microcontrollers) as well as the software that processes it into something useful.
 
-**Web & automation** &nbsp;`Django` · `n8n` · REST/webhooks · `Git & GitHub`
+I've worked with embedded systems (ESP32) across several coursework projects and an instrumented glove for hand rehabilitation, plus some data analysis projects outside of class.
 
-<br>
+Currently looking for internships or junior roles related to biomedical instrumentation, embedded systems, or data applied to health.
 
-### 🔬 Biomedical Instrumentation
+</sub>
 
-> **[SmartHand Rehab](https://github.com/arboledaLeon/smarthand-rehab-guante-instrumentado-esp32)** — Instrumented glove for hand rehabilitation monitoring
->
-> Wearable glove with flex sensors that measures finger flexion angle, **Range of Motion (ROM)** and repetitions during therapy sessions. Includes an analog conditioning stage (op-amp + adjustable offset per channel), on-device OLED feedback for the patient, a desktop app with per-finger charts, and automatic session logging to the cloud with remote query via Telegram.
->
-> *Guante instrumentado que mide ángulo de flexión, ROM y repeticiones. Incluye acondicionamiento analógico, retroalimentación en pantalla para el paciente, app de escritorio y registro automático de sesiones en la nube.*
->
-> `ESP32` · `MicroPython` · `Python/tkinter` · `n8n` · analog conditioning · clinical metrics
+## Tecnologías
 
-<br>
+**Lenguajes:** Python · MicroPython · SQL · HTML/CSS
 
-### 🔌 Embedded Systems
+**Sistemas embebidos:** ESP32 · I²C · SPI · UART · BLE · IR (protocolo NEC) · ADC/DAC/PWM · acondicionamiento de señal analógica
 
-Coursework projects in digital electronics — each one documented with the real problems I ran into and how I solved them.
-*Proyectos de electrónica digital, cada uno documentado con los problemas reales que encontré y cómo los resolví.*
+**Datos:** pandas · NumPy · Matplotlib · Jupyter
 
-| Project | What it does | Key concepts |
-|---|---|---|
-| **[Semáforo + Vúmetro + Melodía](https://github.com/arboledaLeon/esp32-semaforo-vumetro-melodia-tactil)** | Traffic light that starts on a clap, doubles as an audio VU meter and plays a melody on touch | Direct GPIO register writes (`mem32`), DAC sine synthesis, capacitive touch |
-| **[Matriz LED + Clima + Servo](https://github.com/arboledaLeon/esp32-matriz-led-clima-servo-control-remoto)** | IR-remote controlled 32×8 LED matrix with servo, temperature logging and NTP clock | IR decoding (NEC), SPI daisy-chain, current budgeting / brown-out |
-| **[OLED multimodo + Pixmob](https://github.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob)** | 6-mode OLED panel (clock, scroll, icons, images, VU meter) plus IR control of a Pixmob wristband | Non-blocking design with `ticks_ms`, partial display refresh, IR TX/RX conflict |
-| **[Audio Bluetooth + Osciloscopio](https://github.com/arboledaLeon/esp32-audio-bluetooth-osciloscopio)** | Streams audio over BLE to a PC app while drawing the waveform live on the OLED | BLE UART streaming, buffer flow control, Windows threading (STA/MTA) |
+**Web y automatización:** Django · n8n · Git/GitHub
 
-<br>
+## Proyectos
 
-### 📌 Data & Applications
+### Instrumentación biomédica
+<sub>Biomedical instrumentation</sub>
 
-- 🏥 **[Registro Post-Quirúrgico](https://github.com/Alejandro-Valen/Registro_Post_Quirurgico)** *(collaborative with @Alejandro-Valen)* — Remote post-surgical patient monitoring system (Django + WhatsApp bot + clinical rule engine). My role: clinical/product architecture and directing development. *Sistema de seguimiento remoto de pacientes post-quirúrgicos.*
-- ⚽ **[mundial-predictor](https://github.com/arboledaLeon/mundial-predictor)** — Statistical football value-bet detection system (Dixon-Coles + ELO models). *Sistema de análisis estadístico para detectar value bets.*
-- 🌿 **[cannabis-eda-project](https://github.com/arboledaLeon/cannabis-eda-project)** — Exploratory data analysis of 8,910 cannabis strains: data quality, chemical-medicinal profiling and pricing. *EDA de calidad de datos y perfil químico-medicinal.*
+**[SmartHand Rehab](https://github.com/arboledaLeon/smarthand-rehab-guante-instrumentado-esp32)** — Guante con sensores de flexión para monitorear terapias de rehabilitación de mano: mide ángulo de flexión, ROM y repeticiones por dedo. Incluye una etapa de acondicionamiento analógico propia, pantalla OLED con retroalimentación para el paciente, una app de escritorio y registro de sesiones en la nube consultable por Telegram. Proyecto en equipo.
 
-<br>
+<sub>Glove with flex sensors for monitoring hand rehabilitation therapy: measures flexion angle, ROM and repetitions per finger. Includes a custom analog conditioning stage, an OLED screen with feedback for the patient, a desktop app, and cloud session logging queryable via Telegram. Team project.</sub>
 
-### 📫 Contact
-📧 arboledaleon46@gmail.com
+### Sistemas embebidos (ESP32 / MicroPython)
+<sub>Embedded systems (ESP32 / MicroPython)</sub>
+
+Proyectos de la asignatura de Electrónica Digital, documentados con los problemas reales que fui encontrando durante el desarrollo y cómo los resolví.
+<sub>Coursework projects from Digital Electronics, documented with the real problems I ran into during development and how I solved them.</sub>
+
+- **[Semáforo + vúmetro + melodía](https://github.com/arboledaLeon/esp32-semaforo-vumetro-melodia-tactil)** — semáforo que arranca con un aplauso, funciona como vúmetro de audio y toca una melodía al tocar un sensor capacitivo.
+  <sub>Traffic light that starts on a clap, doubles as an audio VU meter, and plays a melody when a capacitive touch sensor is pressed.</sub>
+- **[Matriz LED + clima + servo](https://github.com/arboledaLeon/esp32-matriz-led-clima-servo-control-remoto)** — matriz de LEDs controlada por control remoto IR, con servomotor y registro de temperatura/humedad.
+  <sub>IR remote-controlled LED matrix with a servo motor and temperature/humidity logging.</sub>
+- **[Panel OLED multimodo + Pixmob](https://github.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob)** — pantalla OLED con 6 modos (reloj, íconos, imágenes, vúmetro) y control por IR de una manilla Pixmob.
+  <sub>OLED display with 6 modes (clock, icons, images, VU meter) and IR control of a Pixmob wristband.</sub>
+- **[Audio por Bluetooth + osciloscopio](https://github.com/arboledaLeon/esp32-audio-bluetooth-osciloscopio)** — transmisión de audio por Bluetooth a una app de PC, con la forma de onda dibujada en tiempo real en el OLED.
+  <sub>Bluetooth audio streaming to a PC app, with the waveform drawn live on the OLED.</sub>
+
+### Datos y aplicaciones
+<sub>Data & applications</sub>
+
+- **[Registro Post-Quirúrgico](https://github.com/Alejandro-Valen/Registro_Post_Quirurgico)** (con @Alejandro-Valen) — sistema de seguimiento remoto de pacientes post-quirúrgicos (Django + bot de WhatsApp). Mi parte: arquitectura del producto y dirección del desarrollo.
+  <sub>Remote post-surgical patient monitoring system (Django + WhatsApp bot), built with @Alejandro-Valen. My part: product architecture and directing development.</sub>
+- **[mundial-predictor](https://github.com/arboledaLeon/mundial-predictor)** — análisis estadístico de fútbol para detectar value bets (modelos Dixon-Coles + ELO).
+  <sub>Statistical football analysis to detect value bets (Dixon-Coles + ELO models).</sub>
+- **[cannabis-eda-project](https://github.com/arboledaLeon/cannabis-eda-project)** — análisis exploratorio de 8.910 cepas de cannabis: calidad de datos, perfil químico-medicinal y precios.
+  <sub>Exploratory analysis of 8,910 cannabis strains: data quality, chemical-medicinal profiling, and pricing.</sub>
+
+## Contacto
+
+arboledaleon46@gmail.com
