@@ -38,6 +38,4 @@ Proyectos de la asignatura de Electrónica Digital, documentados con los problem
 - **[mundial-predictor](https://github.com/arboledaLeon/mundial-predictor)** — análisis estadístico de fútbol para detectar value bets (modelos Dixon-Coles + ELO).
 - **[cannabis-eda-project](https://github.com/arboledaLeon/cannabis-eda-project)** — análisis exploratorio de 8.910 cepas de cannabis: calidad de datos, perfil químico-medicinal y precios.
 
-## Contacto
 
-arboledaleon46@gmail.com
